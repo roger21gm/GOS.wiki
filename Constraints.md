@@ -37,3 +37,4 @@ It generates a linear number of clauses. **This propositional formula is allowed
 </p>
 </details>
 
+Therefore, the GOS compiler does a semantic checks to ensure that the formulas contained in a BUP file fulil certain properties. The semantic rules that GOS applies over Boolean operations are described in the following subsections.
